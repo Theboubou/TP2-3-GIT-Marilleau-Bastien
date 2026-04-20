@@ -1,6 +1,0 @@
-A simple Java EE 7 Sample
-=========================
-
-Marilleau Bastien, mais oui vous savez, mais si le gars qui a répondu à deux questions aujourd'hui.
-
-Faites un effort, je suis sur que vous savez !
